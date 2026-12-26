@@ -10,6 +10,7 @@ import { site } from '../lib/site.js';
 import servicePages from '../data/service-pages.json';
 import dealerPages from '../data/dealer-pages.json';
 import rolePages from '../data/role-pages.json';
+import { hostedTools } from '../lib/tools.js';
 
 export async function GET() {
   const [guides, markets, settings] = await Promise.all([
@@ -80,6 +81,10 @@ All of them run in the browser with no signup, email or payment. The full list i
 - [Tracking link builder](${site.url}/tracking-link-builder): builds UTM-tagged links for Google Business Profile, social, email and text.
 - [Sample audit](${site.url}/sample-audit): a worked example of the free dealership audit, using a made-up store.
 - [Ad budget planner](${site.url}/ad-budget-planner): a starting split of a monthly dealership ad budget across brand search, inventory ads, conquest, retargeting, social and testing.
+
+More free tools, hosted at tools.shawnryder.com. No signup needed to see a result:
+
+${hostedTools.map((t) => `- [${t.name}](${t.href}): ${t.blurb}`).join('\n')}
 
 ## Guides
 
