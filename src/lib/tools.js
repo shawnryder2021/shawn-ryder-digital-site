@@ -5,7 +5,15 @@
 // `topic` groups the hub page. `time` is honest: how long a dealer actually
 // spends to get an answer, not how long the page takes to load.
 
-export const toolTopics = ['Leads & sales', 'Local search & SEO', 'Reputation', 'AI search', 'Ad spend & tracking'];
+export const toolTopics = [
+  'Leads & sales',
+  'Website & listings',
+  'Follow-up, service & reviews',
+  'Local search & SEO',
+  'Reputation',
+  'AI search',
+  'Ad spend & tracking',
+];
 
 export const tools = [
   {
@@ -101,6 +109,67 @@ export const tools = [
     blurb: 'Tag links from your Google profile, Facebook, email and texts so analytics shows where each lead came from.',
     topic: 'Ad spend & tracking',
     time: '1 min',
+    isNew: true,
+  },
+];
+
+// Tools that live on tools.shawnryder.com. Kept apart from `tools` because that
+// list also feeds this site's sitemap, which should only hold its own pages.
+export const hostedTools = [
+  {
+    href: 'https://tools.shawnryder.com/',
+    name: 'Website grader',
+    blurb: 'Score your home page out of 100 and get the first three things to fix. Add a competitor to see who\'s ahead.',
+    topic: 'Website & listings',
+    time: '1 min',
+    isNew: true,
+  },
+  {
+    href: 'https://tools.shawnryder.com/vehicle-page-grader/',
+    name: 'Vehicle page grader',
+    blurb: 'Paste one vehicle page. See how it does on photos, price, payment help and an easy next step.',
+    topic: 'Website & listings',
+    time: '1 min',
+    isNew: true,
+  },
+  {
+    href: 'https://tools.shawnryder.com/listing-checker/',
+    name: 'Vehicle listing checker',
+    blurb: 'Paste a vehicle description before you post it. Find what\'s missing and any claims to double-check.',
+    topic: 'Website & listings',
+    time: '1 min',
+    isNew: true,
+  },
+  {
+    href: 'https://tools.shawnryder.com/follow-up-plan/',
+    name: 'Follow-up plan builder',
+    blurb: 'Pick the type of lead and get 10 days of texts, emails and voicemails, written and ready to edit.',
+    topic: 'Follow-up, service & reviews',
+    time: '2 min',
+    isNew: true,
+  },
+  {
+    href: 'https://tools.shawnryder.com/service-reminders/',
+    name: 'Service reminder writer',
+    blurb: 'Messages for tire changeovers, inspections, recalls and missed visits, plus when to send each one.',
+    topic: 'Follow-up, service & reviews',
+    time: '2 min',
+    isNew: true,
+  },
+  {
+    href: 'https://tools.shawnryder.com/review-request-kit/',
+    name: 'Review request kit',
+    blurb: 'Turn your Google review link into a printable QR card, with a text and email to go with it.',
+    topic: 'Follow-up, service & reviews',
+    time: '2 min',
+    isNew: true,
+  },
+  {
+    href: 'https://tools.shawnryder.com/cost-per-sale/',
+    name: 'Cost per sale comparer',
+    blurb: 'Compare your website, listing sites, Google Ads and social. See what each sale really costs you.',
+    topic: 'Ad spend & tracking',
+    time: '3 min',
     isNew: true,
   },
 ];

@@ -1,22 +1,23 @@
 ---
 import Base from '../layouts/Base.astro';
 import SubscribeForm from '../components/SubscribeForm.astro';
-import { tools, toolTopics } from '../lib/tools.js';
+import { tools, hostedTools, toolTopics } from '../lib/tools.js';
 import { site } from '../lib/site.js';
 
 const title = 'Free Dealership Marketing Tools | Shawn Ryder Digital';
 const description =
   'Free calculators and checkers for car dealers: lead follow-up cost, review score, AI visibility, ad budget split and more. No email needed to see your result.';
 
+const allTools = [...tools, ...hostedTools];
 const groups = toolTopics
-  .map((topic) => ({ topic, items: tools.filter((t) => t.topic === topic) }))
+  .map((topic) => ({ topic, items: allTools.filter((t) => t.topic === topic) }))
   .filter((g) => g.items.length);
 
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   name: 'Free dealership marketing tools',
-  itemListElement: tools.map((t, i) => ({
+  itemListElement: allTools.map((t, i) => ({
     '@type': 'ListItem',
     position: i + 1,
     name: t.name,
@@ -61,8 +62,7 @@ const schema = {
       <div>
         <h2>Got an idea for a tool?</h2>
         <p>
-          If there's a number you keep working out on a napkin — cost per sold unit, how many
-          appointments you need to hit target, whatever — tell me. The useful ones get built.
+          If there's a number you keep working out on a napkin, tell me. The useful ones get built.
         </p>
       </div>
       <a href="/contact" class="btn btn-primary">Suggest a tool</a>
